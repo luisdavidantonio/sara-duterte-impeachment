@@ -1,0 +1,21 @@
+order,speaker,short_name,vote,start_hms,end_hms,start_sec,end_sec,duration_sec,youtube_url,word_count,wpm,sentence_count,en_pct,tl_pct,bis_pct,mixed_sent_pct
+1,"Sen. Paolo Benigno ""Bam"" Aquino IV",Bam Aquino,Guilty,00:34:44,00:42:26,2084,2546,462,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=2084s,951,123.5,54,31.2,68.4,0.43,70.4
+2,Sen. Alan Peter Cayetano,Alan Peter Cayetano,Mistrial,00:43:10,00:59:13,2590,3553,963,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=2590s,2185,136.1,171,89.9,10.1,0.05,15.8
+3,Sen. Pia Cayetano,Pia Cayetano,Guilty,00:59:19,01:10:56,3559,4256,697,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=3559s,1523,131.1,109,85.7,14.3,0.0,22.0
+4,"Sen. Joseph Victor ""JV"" Ejercito",JV Ejercito,Guilty,01:11:05,01:12:37,4265,4357,92,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=4265s,174,113.5,9,42.0,57.5,0.57,55.6
+5,"Sen. Francis ""Chiz"" Escudero (Presiding Officer)",Chiz Escudero,Guilty,01:12:56,01:30:10,4376,5410,1034,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=4376s,2351,136.4,116,90.5,9.4,0.09,13.8
+6,"Sen. Christopher Lawrence ""Bong"" Go",Bong Go,Not Guilty,01:30:28,01:41:06,5428,6066,638,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=5428s,1075,101.1,67,55.6,44.3,0.09,29.9
+7,Sen. Risa Hontiveros,Risa Hontiveros,Guilty,01:41:24,01:53:56,6084,6836,752,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=6084s,1108,88.4,97,42.0,57.9,0.09,61.9
+8,"Sen. Panfilo ""Ping"" Lacson Sr.",Ping Lacson,Guilty,01:54:05,02:01:29,6845,7289,444,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=6845s,831,112.3,43,90.3,9.7,0.0,14.0
+9,"Sen. Manuel ""Lito"" Lapid",Lito Lapid,Guilty,02:01:40,02:10:20,7300,7820,520,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=7300s,886,102.2,68,31.0,69.0,0.0,72.1
+10,Sen. Imee Marcos,Imee Marcos,Not Guilty,02:10:33,02:26:30,7833,8790,957,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=7833s,1840,115.4,116,49.3,50.6,0.11,61.2
+11,"Sen. Robinhood ""Robin"" Padilla",Robin Padilla,Not Guilty,02:26:38,02:41:41,8798,9701,903,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=8798s,1440,95.7,86,38.9,61.0,0.07,76.7
+12,"Sen. Francis ""Kiko"" Pangilinan",Kiko Pangilinan,Guilty,02:41:48,02:59:18,9708,10758,1050,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=9708s,1792,102.4,85,43.8,56.0,0.22,67.1
+13,"Sen. Vicente ""Tito"" Sotto III",Tito Sotto,Guilty,02:59:42,03:09:18,10782,11358,576,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=10782s,815,84.9,42,90.2,9.7,0.12,9.5
+14,Sen. Erwin Tulfo,Erwin Tulfo,Guilty,03:09:24,03:17:12,11364,11832,468,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=11364s,713,91.4,30,74.4,25.4,0.14,23.3
+15,Sen. Raffy Tulfo,Raffy Tulfo,Guilty,03:17:30,03:24:24,11850,12264,414,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=11850s,863,125.1,60,80.4,19.6,0.0,36.7
+16,Sen. Joel Villanueva,Joel Villanueva,Guilty,03:24:32,03:44:56,12272,13496,1224,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=12272s,2376,116.5,171,46.0,53.9,0.04,47.4
+17,Sen. Camille Villar,Camille Villar,Not Guilty,03:45:16,03:53:54,13516,14034,518,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=13516s,890,103.1,55,80.0,19.8,0.11,16.4
+18,Sen. Mark Villar,Mark Villar,Guilty,03:54:14,03:54:16,14054,14056,2,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=14054s,4,120.0,1,100.0,0.0,0.0,0.0
+19,"Sen. Juan Miguel ""Migz"" Zubiri",Migz Zubiri,Guilty,03:54:34,04:08:04,14074,14884,810,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=14074s,1476,109.3,97,54.2,45.7,0.14,55.7
+20,"Sen. Sherwin ""Win"" Gatchalian (Senate President)",Win Gatchalian,Guilty,04:08:17,04:25:29,14897,15929,1032,https://www.youtube.com/watch?v=w6KtEfu8Prs&t=14897s,1999,116.2,125,44.5,55.5,0.0,72.0
